@@ -191,11 +191,13 @@ I help startups and businesses turn ideas into reliable, working software that i
 
 <div align="center">
 
-### 🎨 Frontend & Mobile
+### 🎨 Frontend
 
 <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,redux,tailwind,bootstrap" />
 
-<img src="https://img.shields.io/badge/React%20Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+### 📱 Mobile
+
+<img src="https://skillicons.dev/icons?i=react" title="React Native" alt="React Native" /><br/><sub><b>React Native</b></sub>
 
 ### ⚙️ Backend
 
@@ -277,18 +279,6 @@ LangSmith Observability
    ▼
 AWS / Docker / CI-CD
 ```
-
----
-
-# 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Abdullah-Bashir&show_icons=true&theme=tokyonight" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abdullah-Bashir&layout=compact&theme=tokyonight" />
-
-</div>
 
 ---
 
