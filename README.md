@@ -1,10 +1,6 @@
-<div align="center">
-
-<h1>Abdullah Bashir</h1>
-
-<h3>AI Application Engineer | AI Agents, RAG &amp; n8n Automation</h3>
-
-</div>
+<a href="#">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Abdullah%20Bashir&fontSize=55&fontColor=00D9FF&animation=fadeIn&fontAlignY=38&desc=AI%20Application%20Engineer%20%E2%80%A2%20AI%20Agents%20%E2%80%A2%20RAG%20%E2%80%A2%20n8n%20Automation&descAlignY=58&descSize=18" />
+</a>
 
 <div align="center">
 
